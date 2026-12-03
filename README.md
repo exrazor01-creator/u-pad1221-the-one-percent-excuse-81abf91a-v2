@@ -1,10 +1,10 @@
-# u-pad1221-the-one-percent-excuse-81abf91a
+# u-pad1221-the-one-percent-excuse-81abf91a-v2
 
 [![make.fun · u-pad1221-the-one-percent-excuse-81abf91a](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
-[![rank](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/exrazor01-creator/u-pad1221-the-one-percent-excuse-81abf91a/rank.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
-[![reward](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/exrazor01-creator/u-pad1221-the-one-percent-excuse-81abf91a/reward.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![rank](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/exrazor01-creator/u-pad1221-the-one-percent-excuse-81abf91a-v2/rank.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![reward](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/exrazor01-creator/u-pad1221-the-one-percent-excuse-81abf91a-v2/reward.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
 
-One line, 100 characters: the excuse a laptop gives as it dies at one percent battery — a last-percent confession that it was never charging, just holding the cable for emotional support.
+One line, 97 characters: the excuse a laptop gives as it dies at one percent battery — it has been sitting at one percent since Tuesday and hands in its two-weeks notice, effective immediately.
 
 ## Run it
 
